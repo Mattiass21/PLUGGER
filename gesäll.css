@@ -42,7 +42,7 @@ h1{
 .replace{
 	width: 4px;
 	height: 7px; 
-	background: url('bok.png');
+	background: url('bok.PNG');
 	background-size: 117% 108%;
 	background-repeat: no-repeat;
     margin-left: -4px;
